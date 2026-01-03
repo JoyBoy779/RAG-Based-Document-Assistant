@@ -1,0 +1,59 @@
+# PROJECT RUN & EXIT INSTRUCTIONS
+
+This project is a FastAPI-based RAG (Retrieval Augmented Generation) system.
+
+---
+
+## PREREQUISITES
+
+* Python 3.11
+* Virtual environment already created (ragenv)
+* Dependencies installed using requirements.txt
+* .env file present with OPENAI_API_KEY
+
+---
+
+## HOW TO RUN THE PROJECT (Mac / Linux)
+
+1. Open terminal in the project root folder.
+
+2. Activate the virtual environment:
+   source ragenv/bin/activate
+
+3. Start the FastAPI server:
+   uvicorn main:app --reload
+
+4. When you see:
+   "Uvicorn running on [http://127.0.0.1:8000](http://127.0.0.1:8000)"
+
+   Open a browser and visit:
+   [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+
+5. Use the Swagger UI to test the RAG endpoint.
+
+---
+
+## HOW TO STOP / EXIT THE PROJECT
+
+1. Go to the terminal where the server is running.
+
+2. Press:
+   Control + C
+
+   (This stops the FastAPI server.)
+
+3. Exit the virtual environment:
+   deactivate
+
+---
+
+## NOTES
+
+* Do NOT close the terminal without stopping the server.
+* Any new .txt document added to the Data/ folder
+  requires restarting the server.
+* .txt files are data sources and are not executed directly.
+
+---
+
+## END
